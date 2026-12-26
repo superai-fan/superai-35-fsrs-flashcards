@@ -1,0 +1,30 @@
+{
+  "id": "superai-35",
+  "slug": "fsrs-flashcards",
+  "name_en": "SuperAI MemoCard Studio",
+  "name_zh": "SuperAI 记忆闪卡官",
+  "version": "1.0.0",
+  "category": "memory",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "memory",
+    "flashcards",
+    "fsrs",
+    "study",
+    "spaced-repetition",
+    "记忆闪卡",
+    "间隔复习",
+    "学习"
+  ],
+  "summary_en": "FSRS-5 spaced-repetition flashcard studio that distills notes into high-retention study decks with review analytics.",
+  "summary_zh": "基于 FSRS 科学遗忘曲线的智能知识闪卡生成与长期记忆复习管理工作台。",
+  "homepage": "https://superai.fan/plugins/fsrs-flashcards",
+  "repository": "https://github.com/superai-fan/superai-35-fsrs-flashcards",
+  "zero_trust_verified": true
+}
